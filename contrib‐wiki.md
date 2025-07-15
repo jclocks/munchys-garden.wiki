@@ -8,6 +8,8 @@ Below are the requirements for contributing to the wiki:
 * Documents should be apolitical and not use inflammatory tone or language
 
 Style:
+* Filename should be styled as "\<section>-\<identifier>".
+  * For instance, this doc is "contrib-wiki". This is under the "contrib" level document and is identified by the word "wiki".
 * Articles should start with a top-level header (h1), and should be titled in that header with no more than 5 words
 * Rest of the document does not require a specific structure
 
